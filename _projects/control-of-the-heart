@@ -7,4 +7,6 @@ image:
 
 
 
-I conducted a state-space analysis of a theoretical artificial heart as part of a larger group project exploring a system of interest.
+I conducted a state-space analysis of a theoretical artificial heart as part of a larger group project exploring a system of interest:
+
+<iframe src="{{ '/assets/ODP 3_ Client Outline and Pitch.pdf' | relative_url }}" width="100%" height="600px"></iframe>
