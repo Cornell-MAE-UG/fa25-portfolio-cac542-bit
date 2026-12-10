@@ -4,7 +4,7 @@ title: Torque Wrench Design
 description: for MAE 3270 
 ---
 
-#### Baseline Design
+Baseline Design
 
 Results From Hand Calculations:
 
@@ -16,9 +16,8 @@ Results From FEM Analysis:
 - Maximum Normal Stress: 49.431 ksi
 - Deflection of Load Point: 1.5626 in
 
-2. Questions:
+The maximum normal stresses are higher in the FEM analysis than in the hand calculations. This is because the Ansys simulation performs thousands of calculations at each point along the mesh, leading to more complex and accurate calculations of the variations in stress, especially on the handle's surface near the edges of the drive. On the other hand, the hand calculation is based on a more simple, linear model that doesn't take into account the effect of the drive.
 
----
-
+The deflection of the load point is lower in the FEM analysis than in the hand calculations. This is because of the way that Ansys calculates the initial condition, assuming that only the upper part of the drive is fixed while allowing deformation in the bottom part. By contrast, the hand calculation does not take into account the drive at all, instead positing a point torque on the handle's surface.
 
 
