@@ -4,3 +4,27 @@ title: Torque Wrench Design
 description: for MAE 3270
 image: 
 ---
+
+
+
+#### Baseline Design
+
+Results From Hand Calculations:
+
+- Maximum Normal Stress: 35.556 ksi
+- Deflection of Load Point: 1.8284 in
+
+Results From FEM Analysis:
+
+- Maximum Normal Stress: 49.431 ksi
+- Deflection of Load Point: 1.5626 in
+
+2. Questions:
+
+
+
+
+---
+
+
+
