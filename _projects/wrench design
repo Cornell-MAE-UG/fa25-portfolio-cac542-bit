@@ -5,5 +5,5 @@ description: for MAE 3270
 ---
 
 
-<iframe src="{{ '/assets/Torque Wrench.pdf' | relative_url }}" width="100%" height="600px"></iframe>
+<iframe src="{{ '/assets/Torque Wrench 2.pdf' | relative_url }}" width="100%" height="600px"></iframe>
 
